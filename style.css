@@ -1,0 +1,112 @@
+#explore{
+    background-image: url("travel.jpg");
+    background-position: center;
+    background-repeat: repeat-x;
+}
+
+/* Page background */
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+/* Header title */
+h1 {
+margin: 0;
+padding: 50px;
+background-color: #0a3d62;
+color: white;
+text-align: center;
+}
+
+/* Navigation bar */
+#navbar {
+background-color: #1e90ff;
+text-align: right;
+}
+
+/* Navigation links */
+#navbar a {
+color: white;
+text-decoration: none;
+margin: 15px;
+font-size: 18px;
+}
+
+/* Hover effect */
+#navbar a:hover {
+color:black;
+}
+/* Tagline style */
+#tagline {
+text-align: center;
+color: #0a3d62;
+font-size: 32px;
+margin-top: 20px;
+}
+/* Hero image */
+#hero-image {
+display: block;
+margin: auto;
+transition: 0.3s;
+}
+
+/* Blink animation when hovered */
+#hero-image:hover {
+animation: blink 0.6s linear;
+}
+
+/* Keyframes for blink */
+@keyframes blink {
+0% { opacity: 1; }
+50% { opacity: 0; }
+100% { opacity: 1; }
+}
+/* Destinations Section */
+#destinations {
+padding: 40px;
+text-align: center;
+background-color: #f2f9ff;
+}
+
+/* Section Title */
+#destinations h2 {
+font-size: 30px;
+color: #0a3d62;
+margin-bottom: 30px;
+}
+
+/* Card Container (layout) */
+.card-container {
+display: flex;
+justify-content: center;
+gap: 30px;          /* Space between cards */
+flex-wrap: wrap;   /* Responsive wrap */
+}
+
+/* Individual Card */
+.card {
+width: 250px;
+background-color: white;
+border-radius: 15px;      /* Rounded corners */
+box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Shadow */
+padding: 15px;
+transition: transform 0.3s; /* Smooth animation */
+}
+
+/* Card Image */
+.card img {
+width: 100%;
+border-radius: 10px;
+}
+
+/* Card Title */
+.card h3 {
+color: #0a3d62;
+}
+
+/* Hover Lift Animation */
+.card:hover {
+transform: translateY(-10px);
+}
+
